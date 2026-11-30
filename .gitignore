@@ -1,0 +1,10 @@
+release/
+*.dat
+*.tmp
+*.log
+*.pdb
+.vs/
+bin/
+obj/
+Thumbs.db
+Desktop.ini
